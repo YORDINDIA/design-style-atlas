@@ -14,7 +14,8 @@
     "lint": "eslint",
     "validate": "node scripts/validate.mjs",
     "check:contrast": "node scripts/check-contrast.mjs",
-    "mcp": "node ../mcp/server.mjs"
+    "mcp": "node ../mcp/server.mjs",
+    "postbuild": "node scripts/check-export-sitemap.mjs"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
